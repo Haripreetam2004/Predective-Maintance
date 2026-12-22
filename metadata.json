@@ -1,0 +1,6 @@
+{
+  "name": "RotorSense",
+  "description": "Industrial predictive maintenance platform with interactive 3D equipment models, real-time sensor telemetry charts, and failure risk prediction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
